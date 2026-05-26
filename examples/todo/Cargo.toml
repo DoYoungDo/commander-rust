@@ -1,5 +1,5 @@
 [package]
-name = "commander-rust-todo-example"
+name = "todo"
 version = "0.1.0"
 edition = "2024"
 
