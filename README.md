@@ -31,7 +31,7 @@ Git 依赖：
 
 ```toml
 [dependencies]
-commander-rust = { git = "https://github.com/your-name/commander-rust.git" }
+commander-rust = { git = "https://github.com/DoYoungDo/commander-rust.git" }
 ```
 
 ## 快速开始
